@@ -1,0 +1,135 @@
+{
+  "window": {
+    "start": "2026-12-01T14:15:00+08:00",
+    "end": "2026-12-02T21:30:00+08:00"
+  },
+  "baseline": "../2026-11-27-to-12-01-continuation/README.md",
+  "method": "五个空白父历史角色会话各读取本人 Persona 与截止状态，先选日常行为，再按各自实际打开的渠道回填。现实消息的文本来自已发布资料。站屏、订阅号首屏、模拟收件和页面状态均为本轮环境安排，并非历史页面日志。角色自主决定是否注意、阅读、查询、改动行动和留下感想。记录是会话输出的整理。",
+  "sources": {
+    "metro": {
+      "published_date": "2026-11-30",
+      "conservative_available_after": "2026-12-01T00:00:00+08:00",
+      "urls": [
+        "https://www.shanghai.gov.cn/nw31406/20261130/dec99f58ac9949ad8f7a2544eebd8138.html",
+        "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261124/4aca2228b08a463c8dd110794cb5fb0d.html"
+      ],
+      "note": "机场联络线票价单列但计入月度满额优惠；磁浮、金山铁路不计入。查询卡首次概括含混，随后按官方说明回填同一时点。"
+    },
+    "visit": {
+      "conservative_available_after": "2026-12-01T14:13:46+08:00",
+      "urls": [
+        "https://www.news.cn/20261201/28b85b21d074483fa5c862b5db518edb/c.html"
+      ]
+    },
+    "bus": {
+      "published_date": "2026-12-01",
+      "conservative_available_after": "2026-12-02T00:00:00+08:00",
+      "urls": [
+        "https://www.shanghai.gov.cn/nw17239/20261202/cdece86974f24bd68f293a15b04ccbf3.html"
+      ]
+    },
+    "weather": {
+      "conservative_available_after": "2026-12-02T06:00:00+08:00",
+      "urls": [
+        "https://www.info.gov.hk/gia/wr/202612/02/P2026120200121.htm"
+      ],
+      "note": "当日上海城市预报有雨，13–22℃。杨浦逐小时未核。环境曾给出暂定预报，角色暂停，主代理更正后才作选择。"
+    }
+  },
+  "roles": [
+    {
+      "id": "BJ",
+      "name": "许静",
+      "encounters": [],
+      "channels": "共享交接页、仓库工作群、微信通知和会话列表、收藏通勤路线。所开页面无本轮公共新闻输入。",
+      "action": "通勤照常，继续跟两箱凭据。",
+      "reflection": null,
+      "end": "R17 18箱已签收、6箱暂存，待核两箱未得凭据。"
+    },
+    {
+      "id": "SH",
+      "name": "顾宁",
+      "encounters": [
+        {
+          "source": "metro",
+          "at": "2026-12-01T18:20:00+08:00",
+          "channel": "站厅屏",
+          "extent": "headline"
+        },
+        {
+          "source": "metro",
+          "at": "2026-12-02T12:25:00+08:00",
+          "channel": "订阅号首屏点入",
+          "extent": "article"
+        },
+        {
+          "source": "visit",
+          "at": "2026-12-02T12:25:00+08:00",
+          "channel": "订阅号首屏",
+          "extent": "headline"
+        },
+        {
+          "source": "bus",
+          "at": "2026-12-02T12:25:00+08:00",
+          "channel": "订阅号首屏",
+          "extent": "headline"
+        }
+      ],
+      "action": "照常用原码通勤，未改路线或购计次票。因想早点吃饭没去训练。",
+      "reflection": "进站还是照刷。平时这段到底扣多少，哪天对账再看一眼。",
+      "end": "底稿未改，无新训练量。"
+    },
+    {
+      "id": "LZ",
+      "name": "韩志远",
+      "encounters": [
+        {
+          "source": "metro",
+          "at": "2026-12-01T18:20:00+08:00",
+          "channel": "站台屏",
+          "extent": "headline"
+        },
+        {
+          "source": "metro",
+          "at": "2026-12-01T18:25:00+08:00",
+          "channel": "官方票价查询",
+          "extent": "query"
+        }
+      ],
+      "action": "主动查询月累计，继续用原码，没改路线。",
+      "reflection": "先记住门槛改到九十。这个月能不能用上，等看自己的扣费。",
+      "end": "外勤正式复核待确认，下一次力量课未排，运动流水与余额待核。"
+    },
+    {
+      "id": "YC",
+      "name": "方雨婷",
+      "encounters": [
+        {
+          "source": "metro",
+          "at": "2026-12-01T18:10:00+08:00",
+          "channel": "进站屏",
+          "extent": "headline"
+        }
+      ],
+      "action": "刷码正常便继续通勤。次日主动查抱石馆营业入口并询问前台。",
+      "reflection": "想知道几点能进，是怕到了只剩一小会儿，刚热开就得走。",
+      "end": "抱石馆消息12月2日12:23发出，12:24送达，截止无回件或已读回执；未订馆。第二站签字和司机归因待核。"
+    },
+    {
+      "id": "FZ",
+      "name": "林文斌",
+      "encounters": [
+        {
+          "source": "weather",
+          "at": "2026-12-02T07:15:00+08:00",
+          "channel": "手机天气",
+          "extent": "query"
+        }
+      ],
+      "action": "带上折叠伞。没有接触本轮时事标题。",
+      "reflection": null,
+      "end": "一枚底座试摆，三枚尚未装回。无新棋约、钓约或加班安排。"
+    }
+  ],
+  "limits": "单轮、单套模拟分发条件。可区分没有曝光和看到后略过，不估计事件传播覆盖率，不据一次行为固化长期习惯。未发布、未写回 Persona 或上一轮截止状态。"
+}
