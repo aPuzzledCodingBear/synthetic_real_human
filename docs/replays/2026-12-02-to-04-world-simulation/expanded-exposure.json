@@ -1,0 +1,144 @@
+{
+  "window": {
+    "start": "2026-12-02T21:30:00+08:00",
+    "end": "2026-12-04T21:30:00+08:00"
+  },
+  "baseline": "run.json",
+  "method": "保留原回放，以同一五个独立角色会话补跑有限的新闻可见机会。每个角色自行决定是否打开。场景里的屏幕、资讯卡、馆内公告和转发为模拟载体。没有写回长期角色状态。",
+  "sources": {
+    "buffett": [
+      "https://www.berkshirehathaway.com/news/dec0126.pdf"
+    ],
+    "hearing": [
+      "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "https://www.youtube.com/watch?v=KHXsEA4Pg18"
+    ],
+    "hyrox": [
+      "https://hyrox.com/event/30454"
+    ],
+    "crossfit": [
+      "https://games.crossfit.com/competitions",
+      "https://cfshanhai.cn/cfx/en",
+      "https://cfshanhai.cn/cfx/en/sponsors"
+    ],
+    "retail": [
+      "https://sww.sh.gov.cn/swdt/20261204/e4c5840139e04aa3abfe7e1db1ccc307.html"
+    ],
+    "logistics": [
+      "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13095767.html"
+    ],
+    "elevator": [
+      "https://www.samr.gov.cn/xwxcs/dfdt/art/2026/art_6626b0fa24db4c2386cdcaede4a21b1e.html"
+    ]
+  },
+  "events": [
+    {
+      "role": "BJ",
+      "at": "2026-12-04T09:15:00+08:00",
+      "source": [
+        "retail",
+        "logistics"
+      ],
+      "status": "unopened_channel",
+      "note": "没有打开工作资讯列表，未读标题。"
+    },
+    {
+      "role": "BJ",
+      "at": "2026-12-04T18:20:00+08:00",
+      "source": [
+        "buffett"
+      ],
+      "status": "headline",
+      "note": "啊，巴菲特？"
+    },
+    {
+      "role": "BJ",
+      "at": "2026-12-04T18:20:00+08:00",
+      "source": [
+        "hearing"
+      ],
+      "status": "unnoticed",
+      "note": "候车屏另一条未留意。"
+    },
+    {
+      "role": "SH",
+      "at": "2026-12-03T19:10:00+08:00",
+      "source": [
+        "hyrox",
+        "crossfit"
+      ],
+      "status": "headline",
+      "note": "下周就比了啊。时间为课前，截至19:10。"
+    },
+    {
+      "role": "SH",
+      "at": "2026-12-04T16:45:00+08:00",
+      "source": [
+        "retail"
+      ],
+      "status": "headline",
+      "note": "得看有哪几家店、哪几天。"
+    },
+    {
+      "role": "LZ",
+      "at": "2026-12-03T20:40:00+08:00",
+      "source": [
+        "hyrox"
+      ],
+      "status": "headline",
+      "note": "扫到后略过。"
+    },
+    {
+      "role": "LZ",
+      "at": "2026-12-03T20:40:00+08:00",
+      "source": [
+        "crossfit"
+      ],
+      "status": "opened",
+      "note": "查双人组。主办方列北京时间12–13日、只列三人组；CrossFit日历列11–13日。没有报名或发消息。"
+    },
+    {
+      "role": "YC",
+      "at": "2026-12-04T09:15:00+08:00",
+      "source": [
+        "logistics"
+      ],
+      "status": "headline",
+      "note": "读到第一行后转去查看自己的第二站签字。"
+    },
+    {
+      "role": "YC",
+      "at": "2026-12-04T09:15:00+08:00",
+      "source": [
+        "hearing"
+      ],
+      "status": "unnoticed",
+      "note": "未读到标题。"
+    },
+    {
+      "role": "FZ",
+      "at": "2026-12-04T17:10:00+08:00",
+      "source": [
+        "elevator"
+      ],
+      "status": "opened",
+      "note": "从值班群打开旧监管案例，看到已装远程监测而未按规定接入平台的案例。"
+    }
+  ],
+  "additionalSignals": [
+    {
+      "role": "LZ",
+      "kind": "thought",
+      "verbatim": "三个人啊。那我跟顾宁上回练的三轮，先照自己的记。以后真想找双人赛，再看一场能两个人报的。"
+    },
+    {
+      "role": "FZ",
+      "at": "2026-12-04T17:15:00+08:00",
+      "kind": "private_note",
+      "verbatim": "明早轮值翻一下电梯台账，看有没有平台接入记录。找不到，再问维保谁能帮忙核。",
+      "end": "截至21:30未核对。"
+    }
+  ],
+  "publicIntents": [],
+  "limits": "选择性补回放。阅读机会属于模拟，不用于判断五人的长期兴趣或还原真实资讯平台。黄仁勋公开听证在美国东部时间12/3 10:00（北京时间12/3 23:00），两次模拟展示均晚于此。电梯是旧案例的再次流通。"
+}

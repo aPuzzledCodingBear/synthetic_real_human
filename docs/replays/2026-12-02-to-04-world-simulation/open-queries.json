@@ -1,0 +1,93 @@
+{
+  "asOf": "2026-12-04T21:30:00+08:00",
+  "mode": "同一时点的自主搜索试跑。五位角色在看到结果前先提交自己的问题。首屏由公开资料模拟，顺序不是平台历史记录。结果只作为这一刻的探索记录。",
+  "baseline": "expanded-exposure.json",
+  "roles": [
+    {
+      "id": "BJ",
+      "name": "许静",
+      "channel": "上海天气",
+      "query": "上海 长宁 12月5日 上午 逐小时天气",
+      "sources": [
+        "https://sh.weather.com.cn/gdtp/12/4884292.shtml"
+      ],
+      "result": "只核到17:32发布的市级周六预报；长宁8–11点逐小时不可核。",
+      "choice": "次晨出门前看窗外，风雨小则慢跑，风大则走路买菜。",
+      "signal": {
+        "kind": "private_note",
+        "text": "出门带把折叠伞"
+      }
+    },
+    {
+      "id": "SH",
+      "name": "顾宁",
+      "channel": "微信搜一搜",
+      "query": "CrossFit 万宁 CFX SINOFIT 赛程",
+      "sources": [
+        "https://cfshanhai.cn/cfx/en",
+        "https://cfshanhai.cn/cfx/en/sponsors",
+        "https://games.crossfit.com/competitions"
+      ],
+      "result": "点开主办方两日框架，另看见授权总日历卡。追问首日海边开场的单项 Workout；动作和轮数的当时版本未核到。",
+      "choice": "停止搜索，未留提醒。见到韩志远若顺便聊到比赛再提。",
+      "signal": {
+        "kind": "thought",
+        "text": "我就是想看看动作，翻到这儿也差不多了。"
+      }
+    },
+    {
+      "id": "LZ",
+      "name": "韩志远",
+      "channel": "手机公开搜索",
+      "query": "上海 CrossFit 双人赛 12月 报名",
+      "sources": [
+        "https://games.crossfit.com/competitions",
+        "https://cfshanhai.cn/cfx/en",
+        "https://support.hyrox.com/?country=CN"
+      ],
+      "result": "公开索引未核到同时满足2026年12月、上海、CrossFit双人组和主办方报名信息的赛事。",
+      "choice": "没扩大地域或换项目。准备下次进馆顺口问。",
+      "signal": {
+        "kind": "thought",
+        "text": "先照常练。下次到馆，前台有空就顺口问一句，你们平时有两个人一组的小赛吗？有的话在哪儿看通知？"
+      }
+    },
+    {
+      "id": "YC",
+      "name": "方雨婷",
+      "channel": "微信搜一搜",
+      "query": "抱石 轻落脚 重心练习",
+      "sources": [
+        "https://www.bilibili.com/video/BV14V411q7En/",
+        "https://www.youtube.com/watch?v=KGOoe3ZDdYw",
+        "https://www.bilibili.com/video/BV1MG411U7cw/",
+        "https://www.bilibili.com/video/BV1hi4y1F7pT/"
+      ],
+      "result": "选了一条重心练习，跳到说明的9:19；可核是无手攀爬练习，具体站姿与脚点未核。",
+      "choice": "没有继续搜，打算回熟线上重复自己昨天的动作。",
+      "signal": {
+        "kind": "thought",
+        "text": "下次找条熟线，把昨天左脚站稳再换手那一步多走两遍。"
+      }
+    },
+    {
+      "id": "FZ",
+      "name": "林文斌",
+      "channel": "B站",
+      "query": "战锤小队 收纳防蹭漆",
+      "sources": [
+        "https://www.bilibili.com/video/BV1jV411T7s8/",
+        "https://www.bilibili.com/video/BV1du4m137wL/",
+        "https://www.bilibili.com/video/BV11r4y1S76D"
+      ],
+      "result": "扫了三条，未找到能判断手头旧盒适不适合的详情，三条都没点开。",
+      "choice": "先量旧盒，不下单。",
+      "signal": {
+        "kind": "private_note",
+        "text": "最后一枚装好，先量旧盒内高，再比最高那个小人，看看合盖会不会碰。"
+      }
+    }
+  ],
+  "outbound": [],
+  "publicIntents": []
+}
