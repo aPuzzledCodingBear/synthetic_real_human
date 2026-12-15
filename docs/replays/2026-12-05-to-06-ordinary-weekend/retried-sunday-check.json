@@ -1,0 +1,28 @@
+{
+  "next_day": null,
+  "complete": true,
+  "decision_markers": [
+    "12-05:BJ:morning",
+    "12-05:BJ:evening",
+    "12-05:SH:morning",
+    "12-05:SH:evening",
+    "12-05:LZ:morning",
+    "12-05:LZ:evening",
+    "12-05:YC:morning",
+    "12-05:YC:evening",
+    "12-05:FZ:morning",
+    "12-05:FZ:evening",
+    "12-06:BJ:morning",
+    "12-06:BJ:evening",
+    "12-06:SH:morning",
+    "12-06:SH:evening",
+    "12-06:LZ:morning",
+    "12-06:LZ:evening",
+    "12-06:YC:morning",
+    "12-06:YC:evening",
+    "12-06:FZ:morning",
+    "12-06:FZ:evening"
+  ],
+  "simulated_dispatches": 1,
+  "verified": true
+}

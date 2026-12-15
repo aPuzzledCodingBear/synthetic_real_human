@@ -1,0 +1,193 @@
+[
+  {
+    "role": "BJ",
+    "actor": "sun_bj",
+    "day": 2,
+    "decisions": [
+      {
+        "slot": "morning",
+        "kind": "act",
+        "action": "我煎了个蛋，把昨天挪到冰箱前面那袋开过的先吃了。",
+        "uses": [
+          "BJ-food",
+          "own:12-05:BJ:morning"
+        ],
+        "opens": [],
+        "send": [],
+        "close": [],
+        "add": []
+      },
+      {
+        "slot": "evening",
+        "kind": "defer",
+        "action": "我今晚不打开电脑，R17那两箱还是等周一十点再核。",
+        "uses": [
+          "BJ-r17",
+          "own:12-05:BJ:evening"
+        ],
+        "opens": [],
+        "send": [],
+        "close": [],
+        "add": []
+      }
+    ]
+  },
+  {
+    "role": "SH",
+    "actor": "sun_sh",
+    "day": 2,
+    "decisions": [
+      {
+        "slot": "morning",
+        "kind": "act",
+        "action": "我给妈妈补一条：今天要是方便去外婆家，出门前告诉我一声。没约上我就先不出门。",
+        "uses": [
+          "SH-grandma",
+          "own:12-05:SH:morning"
+        ],
+        "opens": [],
+        "send": [
+          {
+            "to": "SH-mom",
+            "text": "今天方便去外婆家吗？要是方便，出门前跟我说一声，我先不往桃浦跑。"
+          }
+        ],
+        "close": [],
+        "add": []
+      },
+      {
+        "slot": "evening",
+        "kind": "act",
+        "action": "今天没约上，我就不往桃浦跑了，下次再问哪天方便。底稿今晚也不动。",
+        "uses": [
+          "SH-grandma",
+          "SH-r17"
+        ],
+        "opens": [],
+        "send": [],
+        "close": [
+          "SH-grandma"
+        ],
+        "add": []
+      }
+    ]
+  },
+  {
+    "role": "YC",
+    "actor": "sun_yc",
+    "day": 2,
+    "decisions": [
+      {
+        "slot": "morning",
+        "kind": "act",
+        "action": "我上午只拆工作背包和充电器那一箱，把周一出门要带的东西放到门边。其余箱子先留着，下午半天归我。",
+        "uses": [
+          "YC-move",
+          "own:12-05:YC:morning"
+        ],
+        "opens": [],
+        "send": [],
+        "close": [],
+        "add": []
+      },
+      {
+        "slot": "evening",
+        "kind": "act",
+        "action": "我把现场签字和司机归因拆成两条待核项，周一分别对证据。签过字也不等于责任已经查清，今晚不先填结论。",
+        "uses": [
+          "YC-report"
+        ],
+        "opens": [],
+        "send": [],
+        "close": [],
+        "add": []
+      }
+    ]
+  },
+  {
+    "role": "FZ",
+    "actor": "sun_fz",
+    "day": 2,
+    "decisions": [
+      {
+        "slot": "morning",
+        "kind": "act",
+        "action": "我先量了旧盒内高，再把最高的模型连底座一起量。先把这两项记下，不急着下单。",
+        "uses": [
+          "FZ-box",
+          "own:12-05:FZ:evening",
+          "FZ-sat-sorted"
+        ],
+        "opens": [],
+        "send": [],
+        "close": [
+          "FZ-sat-sorted"
+        ],
+        "add": [
+          {
+            "id": "FZ-sun-measured",
+            "text": "已量旧盒内高和最高模型含底座的高度；还没试摆合盖，未下单。"
+          }
+        ]
+      },
+      {
+        "slot": "evening",
+        "kind": "act",
+        "action": "我把最高的模型放进旧盒试了试，没硬压盖子。今晚就做到这里，待装的底座留着下回再弄。",
+        "uses": [
+          "FZ-sun-measured",
+          "FZ-base"
+        ],
+        "opens": [],
+        "send": [],
+        "close": [
+          "FZ-sun-measured"
+        ],
+        "add": [
+          {
+            "id": "FZ-sun-box-trial",
+            "text": "最高模型已在旧盒里试摆，尚未确认合盖余量；未下单。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "role": "LZ",
+    "actor": "sun_lz",
+    "day": 2,
+    "decisions": [
+      {
+        "slot": "morning",
+        "kind": "act",
+        "action": "我把训练包里的护膝拿出来晾一晾，工鞋和工具留在原处。比赛不专门跑一趟，哪天顺路到馆再问。",
+        "uses": [
+          "own:12-05:LZ:morning",
+          "LZ-race"
+        ],
+        "opens": [],
+        "send": [],
+        "close": [],
+        "add": []
+      },
+      {
+        "slot": "evening",
+        "kind": "act",
+        "action": "我把轮值、旧工单和扣费流水分开记了个待核清单。轮值没确认，我先不约训练；扣费没对上流水，也不往运动账里填数。",
+        "uses": [
+          "LZ-roster",
+          "LZ-ledger"
+        ],
+        "opens": [],
+        "send": [],
+        "close": [],
+        "add": [
+          {
+            "id": "LZ-12-06-checklist",
+            "text": "周日晚把轮值、旧工单和扣费流水分列待核；未确认轮值，不约训练；未核流水，不填金额。"
+          }
+        ]
+      }
+    ]
+  }
+]
