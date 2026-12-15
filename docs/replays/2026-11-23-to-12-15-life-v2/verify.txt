@@ -1,0 +1,26 @@
+{
+  "cutoff": "2026-12-15T22:35",
+  "inbox_actions": {
+    "defer": 2,
+    "read": 13
+  },
+  "observations": {
+    "BJ": 12,
+    "FZ": 13,
+    "LZ": 13,
+    "SH": 12,
+    "YC": 14
+  },
+  "observed_effects": 1,
+  "simulated_read": 13,
+  "simulated_sent": 18,
+  "unread": [
+    "FZ-i-YC-i-FZ-o09-2026-12-10T21:39-2026-12-15T22:18",
+    "LZ-i-SH-i-LZ-o12-2026-12-15T22:29-2026-12-15T22:35",
+    "LZ-i-YC-i-LZ-o07-2026-12-05T12:44-2026-12-06T17:24",
+    "LZ-o04",
+    "SH-i-BJ-i-SH-o06-2026-12-03T11:27-2026-12-04T19:33"
+  ]
+}
+PASS: anchored inbox, delivery/address/prior-read ordering, duplicate suppression, isolated checkpoint rebuild
+PASS: fresh-process resume from saved prefix equals final.json byte-for-byte
