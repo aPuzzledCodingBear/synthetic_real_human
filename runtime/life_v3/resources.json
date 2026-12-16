@@ -1,0 +1,12 @@
+[
+  {
+    "id": "climbing-sector-hours",
+    "owner": "venue-operator",
+    "channel": "climbing-venue",
+    "audience": [
+      "LZ",
+      "YC",
+      "FZ"
+    ]
+  }
+]
