@@ -36,5 +36,47 @@ class ContactControls(unittest.TestCase):
         self.assertEqual(overlaps(t,[.2,.1,.1]).tolist(),[0])
         self.assertEqual(len(overlaps(t+[0,0,.2],[.2,.1,.1])),0)
         self.assertEqual(len(overlaps(t+[0,0,.1],[.2,.1,.1])),0)
+    def test_invalid_evidence(self):
+        from box import overlaps
+        v = np.zeros((1, 3, 3), dtype=np.float32)
+        p = [[0, 0, 0]]
+        identity = np.eye(3)
+        tri = [[[0,0,0], [1,0,0], [0,1,0]]]
+        invalid = [
+            (reject_grip, ([], [], .002, 0)),
+            (reject_grip, ([0], [True, False], .002, 0)),
+            (reject_grip, ([0], [1], .002, 0)),
+            (reject_grip, ([0j], [True], .002, 0)),
+            (reject_grip, ([float("nan")], [True], .002, 0)),
+            (reject_grip, ([0], [True], -1, 0)),
+            (reject_grip, ([0], [True], .002, float("inf"))),
+            (reject_grip, ([0], [True], [.002], 0)),
+            (contact, ([], [0]*3, identity, [1]*3)),
+            (contact, (p, [0]*3, identity.astype(complex), [1]*3)),
+            (contact, ([0, 0, 0], [0]*3, identity, [1]*3)),
+            (contact, (p, [0], identity, [1]*3)),
+            (contact, (p, [0]*3, identity*2, [1]*3)),
+            (contact, (p, [0]*3, identity[:, :2], [1]*3)),
+            (contact, (p, [0]*3, identity, [1,1,0])),
+            (contact, (p, [0]*3, identity, [1])),
+            (support, ([], 0, True, .001)),
+            (support, ([[0,0]], 0, True, .001)),
+            (support, (p, 0, True, -1)),
+            (support, (p, "0", True, .001)),
+            (support, (p, float("nan"), True, .001)),
+            (support, (p, 0, True, float("inf"))),
+            (support, (p, 0, "false", .001)),
+            (scan, (v, [[0,1,2]], [[0,1], [2,0], [1,2]])),
+            (scan, (v, [], [[0,1,2]])),
+            (overlaps, (np.empty((0,3,3)), [1]*3)),
+            (overlaps, (tri, 1)),
+            (overlaps, (np.array(tri, complex), [1]*3)),
+            (overlaps, (tri, [1,1,-1])),
+        ]
+        for func, args in invalid:
+            with self.subTest(function=func.__name__, args=repr(args)):
+                with self.assertRaises(ValueError):
+                    func(*args)
+
 if __name__=='__main__':
     unittest.main()

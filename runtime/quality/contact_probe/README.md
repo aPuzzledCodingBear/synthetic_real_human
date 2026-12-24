@@ -1,6 +1,6 @@
 # Surface and grasp regression checks
 
-This probe can reject a rendered pose. A clear result alone cannot authorize release.
+This probe can reject a rendered pose. A clear result alone cannot authorize release. Missing, malformed or non-finite evidence and invalid thresholds raise ValueError and must be recorded as UNVERIFIED, never treated as clearance. Required hand masks must be nonempty Boolean vectors matching the finite gaps. Contact axes must be orthonormal (absolute tolerance 1e-6) and box half-extents strictly positive.
 
 Build and run in this directory with a C++17 compiler and Python 3 with NumPy. The filename of the shared library is fixed for reproducibility.
 
@@ -19,4 +19,4 @@ Record one signed gap per hand per component. Take the minimum across components
 
 A private pre-fix run used five independent meshes over 816 poses each. A room-versus-body probe reported zero hits. The additional rigid-object check found a static support conflict throughout one track. Two held items registered negative vertex gaps on 2 and 75 frames, while the full triangle-versus-solid test flagged 16 and 182 frames respectively. With two hands required, a separate pickup exceeded 20 mm on one side. Every track also generated skin and garment crossing candidates. Counts cover poses, not unique defects. No claim of visual or physics clearance follows from these numbers.
 
-The five test groups cover skin and garment crossings, hand-specific separation or intrusion, missing support and penetration, between-sample tunneling, and a triangle crossing a thin box. Missing full continuous sweeps, unresolved self-intersections or uncertain visibility keep a production review open.
+The five original test groups cover skin and garment crossings, hand-specific separation or intrusion, missing support and penetration, between-sample tunneling, and a triangle crossing a thin box. A sixth group rejects malformed/empty geometry, invalid hand evidence and thresholds. Surface-only crossing tests cannot establish containment clearance. Missing full continuous sweeps, unresolved self-intersections or uncertain visibility keep a production review open.
